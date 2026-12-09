@@ -59,9 +59,32 @@ function animateValue(id, start, end, duration) {
   requestAnimationFrame(step);
 }
 
+// القيم الأساسية بتاريخ 9 ديسمبر 2026
+const COUNTER_BASE_DATE = new Date(2026, 11, 9);
+const BASE_PROJECTS = 4490;
+const BASE_CLIENTS = 800;
+const MONTHLY_INCREASE = 4;
+
+function getCompletedMonths(startDate, currentDate = new Date()) {
+  let months =
+    (currentDate.getFullYear() - startDate.getFullYear()) * 12 +
+    (currentDate.getMonth() - startDate.getMonth());
+
+  if (currentDate.getDate() < startDate.getDate()) {
+    months--;
+  }
+
+  return Math.max(0, months);
+}
+
 window.addEventListener("DOMContentLoaded", () => {
-  animateValue("projectCount", 0, 4490, 2200);
-  animateValue("clientCount", 0, 800, 1800);
+  const completedMonths = getCompletedMonths(COUNTER_BASE_DATE);
+
+  const currentProjects = BASE_PROJECTS + completedMonths * MONTHLY_INCREASE;
+  const currentClients = BASE_CLIENTS + completedMonths * MONTHLY_INCREASE;
+
+  animateValue("projectCount", 0, currentProjects, 2200);
+  animateValue("clientCount", 0, currentClients, 1800);
   animateValue("exp", 0, 5, 1500);
 });
 
