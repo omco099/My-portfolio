@@ -34,7 +34,7 @@ function renderProjects(filter = "all") {
     card.dataset.category = project.category;
     const title = currentLanguage === "ar" ? project.ar : project.name;
     const category = currentLanguage === "ar" ? project.arType : project.type;
-    const projectDomain = new URL(project.url).hostname.replace(/^www\\./, "");
+    const projectDomain = new URL(project.url).hostname.replace(/^www\./, "");
     card.innerHTML = `
       <div class="project-thumb">
         <span class="thumb-fallback">${project.mark}</span>
