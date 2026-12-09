@@ -29,8 +29,12 @@ function renderProjects(filter = "all") {
   if (!projectsGrid) return;
   projectsGrid.innerHTML = "";
   projectsData.filter(project => filter === "all" || project.category === filter).forEach((project, index) => {
-    const card = document.createElement("article");
+    const card = document.createElement("a");
     card.className = "project-card reveal";
+    card.href = project.url;
+    card.target = "_blank";
+    card.rel = "noopener noreferrer";
+    card.setAttribute("aria-label", currentLanguage === "ar" ? "زيارة مشروع " + project.ar : "Visit " + project.name);
     card.dataset.category = project.category;
     const title = currentLanguage === "ar" ? project.ar : project.name;
     const category = currentLanguage === "ar" ? project.arType : project.type;
@@ -44,7 +48,7 @@ function renderProjects(filter = "all") {
       <div class="project-info">
         <h3>${title}</h3>
         <p>${category}</p>
-        <a class="project-link" href="${project.url}" target="_blank" rel="noopener noreferrer"><span>${currentLanguage === "ar" ? "زيارة المشروع" : "Visit Project"}</span><b>↗</b></a>
+        <span class="project-link"><span>${currentLanguage === "ar" ? "زيارة المشروع" : "Visit Project"}</span><b>↗</b></span>
       </div>`;
     const img = card.querySelector(".project-logo");
     if (img) img.addEventListener("error", () => img.remove(), {once:true});
