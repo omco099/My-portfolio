@@ -1,61 +1,121 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Omar port</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="css/styles.css" />
-<link rel="stylesheet" href="css/normaliz.css" />
-<link rel="stylesheet" href="css/all.main.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c1026">
+  <meta name="description" content="Omar Ahmed — WordPress Developer, WooCommerce Specialist and UI Engineer.">
+  <title>Omar Ahmed — WordPress Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/normaliz.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-<header>
-  <div class="header-content">
-    <h1 class="header-title"> My portfolio </h1>
-    <div class="typing" id="typing"></div>
-  </div>
-</header>
-
-<main class="container">
-  <section class="about-me">
-    <h2>معلومات عني</h2>
-    <p>
-      أنا <span class="highlight">Omar Ahmed</span>، مطور ويب محترف متخصص في <b>ووردبريس والتصميم التفاعلي</b> وتنفيذ حلول متكاملة للشركات والمتاجر باستخدام <span class="highlight">CSS & JavaScript & Elementor & Salla</span> مع خبرة قوية تصل الى 4 سنوات في تحسين الأداء وتجربة المستخدم.
-    </p>
-    <ul>
-      <li>تطوير مواقع شركات ومتاجر إلكترونية متقدمة</li>
-      <li>تكامل وتنسيق مع SEO</li>
-      <li>خدمات UI/UX احترافية ودعم فني دائم</li>
-    </ul>
-    <div class="stats">
-      <div>
-        <div class="label-text">أكثر من مشروع</div>
-        <span id="projectCount" class="count-number">0</span>
-      </div>
-      <div>
-        <div class="label-text">أكثر من عميل</div>
-        <span id="clientCount" class="count-number">0</span>
-      </div>
-      <div>
-        <div class="label-text">سنوات خبرة</div>
-        <span id="exp" class="count-number">0</span>
-      </div>
+  <div class="page-glow page-glow-one"></div>
+  <div class="page-glow page-glow-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Omar Ahmed home"><span class="brand-mark">&lt;/&gt;</span><span>Omar Ahmed</span></a>
+    <span class="header-role" data-en="WordPress Developer" data-ar="مطور ووردبريس">WordPress Developer</span>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+      <a href="#about" data-en="About" data-ar="عني">About</a>
+      <a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+      <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-switch" id="languageSwitch" aria-label="Switch language"><span class="active">EN</span><span>AR</span></button>
+      <a class="availability" href="#contact"><i></i><span data-en="Available for Projects" data-ar="متاح للمشاريع">Available for Projects</span></a>
     </div>
-  </section>
+  </header>
 
-  <section class="projects-section">
-    <h2>مشاريعي</h2>
-    <div class="projects-grid" id="projectsGrid"></div>
-  </section>
-</main>
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-dot"></span><span data-en="Hi, I'm Omar Ahmed" data-ar="مرحبًا، أنا عمر أحمد">Hi, I'm Omar Ahmed</span></div>
+        <h1 data-en-html="Building powerful digital experiences with <em>WordPress.</em>" data-ar-html="أبني تجارب رقمية مميزة باستخدام <em>ووردبريس.</em>">Building powerful digital experiences with <em>WordPress.</em></h1>
+        <p class="hero-subtitle" data-en="WordPress Developer · WooCommerce Specialist · UI Engineering" data-ar="مطور ووردبريس · متخصص WooCommerce · تطوير واجهات المستخدم">WordPress Developer · WooCommerce Specialist · UI Engineering</p>
+        <p class="hero-arabic" data-en="Turning ideas into digital products that work." data-ar="أحوّل الأفكار إلى مواقع ومتاجر رقمية تعمل بكفاءة.">Turning ideas into digital products that work.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary" href="#projects"><span data-en="View My Work" data-ar="شاهد أعمالي">View My Work</span><b>↗</b></a>
+          <a class="button button-ghost" href="#contact"><span data-en="Get In Touch" data-ar="تواصل معي">Get In Touch</span><b>↗</b></a>
+        </div>
+      </div>
+      <div class="hero-art reveal" id="heroArt" aria-label="Interactive 3D developer workspace">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="float-chip chip-wordpress">W</div>
+        <div class="float-chip chip-code">&lt;/&gt;</div>
+        <div class="float-chip chip-cart">◈</div>
+        <div class="laptop-scene" id="laptopScene">
+          <div class="laptop-screen">
+            <div class="screen-top"><span></span><span></span><span></span><small>omar.dev — workspace</small></div>
+            <div class="code-window">
+              <div class="code-line"><i>01</i><span class="code-purple">const</span> developer = <span class="code-green">"Omar Ahmed"</span>;</div>
+              <div class="code-line"><i>02</i><span class="code-purple">const</span> skills = [</div>
+              <div class="code-line indent"><i>03</i><span class="code-yellow">"WordPress"</span>, <span class="code-yellow">"WooCommerce"</span>,</div>
+              <div class="code-line indent"><i>04</i><span class="code-yellow">"UI/UX"</span>, <span class="code-yellow">"JavaScript"</span></div>
+              <div class="code-line"><i>05</i>];</div>
+              <div class="code-line"><i>06</i><span class="code-blue">build</span>(<span class="code-green">"Your next idea"</span>);<b class="cursor"></b></div>
+            </div>
+          </div>
+          <div class="laptop-base"><div class="trackpad"></div></div>
+        </div>
+        <div class="hero-orb"><span>&lt;/&gt;</span></div>
+        <div class="art-caption"><span class="caption-line"></span><span data-en="DESIGN · DEVELOP · DEPLOY" data-ar="تصميم · تطوير · إطلاق">DESIGN · DEVELOP · DEPLOY</span></div>
+      </div>
+      <div class="hero-scroll"><span data-en="SCROLL TO EXPLORE" data-ar="مرر لاستكشاف الموقع">SCROLL TO EXPLORE</span><i></i></div>
+    </section>
 
-<footer>
-  &copy; 2025 Omar Ahmed | جميع الحقوق محفوظة
-</footer>
+    <section class="stats-strip section-shell reveal" aria-label="Experience statistics">
+      <div class="stat-item"><span class="stat-icon">▱</span><div><strong id="projectCount">4,490+</strong><small data-en="Projects" data-ar="مشروع">Projects</small></div></div>
+      <div class="stat-item"><span class="stat-icon">♙</span><div><strong id="clientCount">800+</strong><small data-en="Clients" data-ar="عميل">Clients</small></div></div>
+      <div class="stat-item"><span class="stat-icon">◷</span><div><strong id="exp">5</strong><small data-en="Years of Experience" data-ar="سنوات خبرة">Years of Experience</small></div></div>
+    </section>
 
-<script src="js/scripts.js"></script>
+    <section class="content-section section-shell" id="about">
+      <div class="section-heading reveal"><div><span class="section-kicker" data-en="A LITTLE ABOUT ME" data-ar="نبذة عني">A LITTLE ABOUT ME</span><h2 data-en-html="Code with purpose.<br><em>Design with impact.</em>" data-ar-html="برمجة بهدف واضح.<br><em>وتصميم يترك أثرًا.</em>">Code with purpose.<br><em>Design with impact.</em></h2></div><p data-en="I build and improve websites and online stores with a focus on performance, usability and maintainable code." data-ar="أطوّر المواقع والمتاجر الإلكترونية مع التركيز على الأداء وسهولة الاستخدام وجودة الكود.">I build and improve websites and online stores with a focus on performance, usability and maintainable code.</p></div>
+      <div class="about-grid">
+        <article class="about-panel glass-panel reveal"><span class="panel-index">01 / PROFILE</span><h3 data-en="From idea to launch" data-ar="من الفكرة إلى الإطلاق">From idea to launch</h3><p data-en="I work across WordPress, WooCommerce and front-end interfaces to turn business requirements into practical digital experiences." data-ar="أعمل على ووردبريس وWooCommerce وواجهات المستخدم لتحويل احتياجات الأعمال إلى تجارب رقمية عملية.">I work across WordPress, WooCommerce and front-end interfaces to turn business requirements into practical digital experiences.</p><div class="profile-tags"><span>WordPress</span><span>WooCommerce</span><span>Elementor</span><span>JavaScript</span></div></article>
+        <article class="about-panel skill-panel glass-panel reveal"><span class="panel-index">02 / TOOLKIT</span><h3 data-en="Tools I work with" data-ar="الأدوات التي أستخدمها">Tools I work with</h3><div class="skill-list"><span>WP</span><span>WC</span><span>JS</span><span>GSAP</span><span>CSS</span><span>UI</span><span>PHP</span><span>Figma</span></div></article>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="services">
+      <div class="section-heading reveal"><div><span class="section-kicker" data-en="WHAT I DO" data-ar="ماذا أقدم">WHAT I DO</span><h2 data-en-html="Services built around <em>your goals.</em>" data-ar-html="خدمات تناسب <em>أهداف مشروعك.</em>">Services built around <em>your goals.</em></h2></div><p data-en="A focused set of development and interface services for businesses and online stores." data-ar="خدمات تطوير وواجهات موجهة للشركات والمتاجر الإلكترونية.">A focused set of development and interface services for businesses and online stores.</p></div>
+      <div class="services-grid">
+        <article class="service-card reveal"><span class="service-icon">W</span><span class="service-number">01</span><h3 data-en="WordPress Development" data-ar="تطوير ووردبريس">WordPress Development</h3><p data-en="Business websites, custom themes and tailored functionality." data-ar="مواقع الشركات والقوالب المخصصة والوظائف البرمجية حسب الحاجة.">Business websites, custom themes and tailored functionality.</p></article>
+        <article class="service-card reveal"><span class="service-icon">WOO</span><span class="service-number">02</span><h3 data-en="WooCommerce Solutions" data-ar="حلول WooCommerce">WooCommerce Solutions</h3><p data-en="Online stores, checkout flows, shipping rules and custom integrations." data-ar="متاجر إلكترونية وتجربة دفع وقواعد شحن وربط الأنظمة.">Online stores, checkout flows, shipping rules and custom integrations.</p></article>
+        <article class="service-card reveal"><span class="service-icon">✳</span><span class="service-number">03</span><h3 data-en="UI Engineering" data-ar="تطوير واجهات المستخدم">UI Engineering</h3><p data-en="Responsive interfaces, interaction design and motion details." data-ar="واجهات متجاوبة وتفاعلات وحركات مدروسة.">Responsive interfaces, interaction design and motion details.</p></article>
+        <article class="service-card reveal"><span class="service-icon">&lt;/&gt;</span><span class="service-number">04</span><h3 data-en="Custom Solutions" data-ar="حلول برمجية مخصصة">Custom Solutions</h3><p data-en="Plugins, integrations and workflow automation for WordPress." data-ar="إضافات وربط أنظمة وأتمتة مهام داخل ووردبريس.">Plugins, integrations and workflow automation for WordPress.</p></article>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="projects">
+      <div class="section-heading reveal"><div><span class="section-kicker" data-en="SELECTED PROJECTS" data-ar="مشاريع مختارة">SELECTED PROJECTS</span><h2 data-en-html="Work that <em>speaks.</em>" data-ar-html="مشاريع <em>تتحدث عن نفسها.</em>">Work that <em>speaks.</em></h2></div><p data-en="A selection of websites and online stores I have worked on." data-ar="مجموعة من المواقع والمتاجر التي عملت على تنفيذها.">A selection of websites and online stores I have worked on.</p></div>
+      <div class="project-filters reveal" id="projectFilters">
+        <button class="filter-button active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+        <button class="filter-button" data-filter="ecommerce" data-en="E-commerce" data-ar="متاجر إلكترونية">E-commerce</button>
+        <button class="filter-button" data-filter="corporate" data-en="Corporate" data-ar="شركات">Corporate</button>
+        <button class="filter-button" data-filter="marketing" data-en="Marketing" data-ar="تسويق">Marketing</button>
+        <button class="filter-button" data-filter="services" data-en="Services" data-ar="خدمات">Services</button>
+        <button class="filter-button" data-filter="other" data-en="Other" data-ar="أخرى">Other</button>
+      </div>
+      <div class="projects-grid" id="projectsGrid"></div>
+    </section>
+
+    <section class="contact-section section-shell reveal" id="contact">
+      <div class="contact-card">
+        <div><span class="section-kicker" data-en="HAVE A PROJECT IN MIND?" data-ar="لديك مشروع تريد تنفيذه؟">HAVE A PROJECT IN MIND?</span><h2 data-en-html="Let's build something <em>that matters.</em>" data-ar-html="لنبنِ شيئًا <em>يحقق هدفك.</em>">Let's build something <em>that matters.</em></h2><p data-en="Have an idea or a project? Explore my work and connect with me through GitHub." data-ar="لديك فكرة أو مشروع؟ شاهد أعمالي وتواصل معي عبر GitHub.">Have an idea or a project? Explore my work and connect with me through GitHub.</p></div>
+        <a class="button button-primary" href="https://github.com/omco099" target="_blank" rel="noopener"><span data-en="Visit GitHub" data-ar="زيارة GitHub">Visit GitHub</span><b>↗</b></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer section-shell"><a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span>Omar Ahmed</span></a><span data-en="© 2026 Omar Ahmed. All rights reserved." data-ar="© 2026 عمر أحمد. جميع الحقوق محفوظة.">© 2026 Omar Ahmed. All rights reserved.</span><a href="#home" data-en="Back to top ↑" data-ar="العودة للأعلى ↑">Back to top ↑</a></footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="js/scripts.js" defer></script>
 </body>
 </html>
