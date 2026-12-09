@@ -83,3 +83,14 @@ button{font:inherit}
   .project-category{font-size:18px}
   .platforms-panel{padding:20px}
 }
+
+/* Platform brand marks and minimum readable type */
+.platform-logo img{width:48px;height:48px;object-fit:contain;display:block}
+.platform-logo .zid-symbol{width:46px;height:46px;display:block;flex:0 0 auto}
+h3,h4,h5,h6,p{font-size:18px}
+.about-panel h3,.service-card h3,.project-info h3{font-size:20px}
+.service-card p,.project-info p,.about-panel p,.section-heading>p,.contact-card p,.platform-copy p{font-size:18px}
+@media(max-width:760px){
+  .service-card h3,.project-info h3,.about-panel h3{font-size:20px}
+  .service-card p,.project-info p,.about-panel p,.section-heading>p,.contact-card p,.platform-copy p{font-size:18px}
+}
