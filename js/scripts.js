@@ -36,35 +36,33 @@ function typeLoop() {
 typeLoop();
 
 function animateValue(id, start, end, duration) {
-  let current = start;
-  const range = end - start;
-  const increment = end > start ? 1 : -1;
+  const element = document.getElementById(id);
+  if (!element) return;
 
-  const obj = document.getElementById(id);
+  const startTime = performance.now();
 
-  function step() {
-    current += increment;
+  function step(now) {
+    const progress = Math.min((now - startTime) / duration, 1);
+    const easedProgress = 1 - Math.pow(1 - progress, 3);
+    const value = Math.round(start + (end - start) * easedProgress);
 
-    obj.textContent = current;
+    element.textContent = value.toLocaleString("en-US");
 
-    if (
-      (increment > 0 && current < end) ||
-      (increment < 0 && current > end)
-    ) {
+    if (progress < 1) {
       requestAnimationFrame(step);
     } else {
-      obj.textContent = end;
+      element.textContent = end.toLocaleString("en-US");
     }
   }
 
-  obj.textContent = start;
+  element.textContent = start.toLocaleString("en-US");
   requestAnimationFrame(step);
 }
 
 window.addEventListener("DOMContentLoaded", () => {
-  animateValue("projectCount", 0, 500, 2200);
-  animateValue("clientCount", 0, 150, 1800);
-  animateValue("exp", 0, 6, 1500);
+  animateValue("projectCount", 0, 4490, 2200);
+  animateValue("clientCount", 0, 800, 1800);
+  animateValue("exp", 0, 5, 1500);
 });
 
 const projectsData = [
